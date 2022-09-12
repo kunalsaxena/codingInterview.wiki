@@ -1,7 +1,4 @@
-=====================
-Important Study Links
-=====================
-
+# Important Study Links
 
 http://www.javarticles.com/category/design-patterns 
 
@@ -86,19 +83,6 @@ index.html
 Immutability
 * https://howtodoinjava.com/core-java/basics/how-to-make-a-java-class￾immutable/
 * https://www.journaldev.com/129/how-to-create-immutable-class-in-java
-
-### System Design
-
-* Seat Booking System - https://softwareengineering.stackexchange.com/questions/117643/how-does-a-movie-theater-seat-booking-system-prevent-multiple-users￾from-reservi
-* Example Systems - https://www.educative.io/collection/5668639101419520/5649050225344512
-* More Examples - https://hackernoon.com/top-10-system-design-interview-questions￾for-software-engineers-8561290f0444
-* https://www.hiredintech.com/courses/algorithm-design
-* basics https://www.hiredintech.com/classrooms/system-design/lesson/52
-
-### Scalability Concepts
-* http://horicky.blogspot.in/2010/10/scalable-system-design-patterns.html
-* http://www.aosabook.org/en/distsys.html
-* https://lethain.com/introduction-to-architecting-systems-for-scale/
 
 ### Java 8
 
