@@ -38,3 +38,4 @@ https://450dsa.com/array
 ***
 Find answers to?
 1. what is stable sorting?
+2. How to solve the ordering/sequencing problem in the message queue? Also, consider distributed scenarios.
