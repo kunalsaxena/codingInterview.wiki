@@ -10,38 +10,44 @@ Experience - 10
 2. Cracking the coding interview
 
 # Algorithms
-### Sorting Algos
+### Sorting Algos1. 
 1. Insertion Sort
 1. Merge Sort - [source - book]
-1. Quick Sort - [source - https://youtu.be/COk73cpQbFQ]
+1. Quick Sort - [source - [https://youtu.be/COk73cpQbFQ](https://youtu.be/COk73cpQbFQ)]
 1. Heap Sort - https://www.geeksforgeeks.org/heap-sort
 1. Bubble Sort - [sourabhschool YT](https://www.youtube.com/watch?v=Jdtq5uKz)
 1. Selection Sort - [sourabhschool YT](https://www.youtube.com/watch?v=GUDLRan2DWM)
 
+**Extras**
+
+[Radix Sort - why it is not used often](https://softwareengineering.stackexchange.com/questions/77529/why-isnt-radix-sort-used-more-often)
+
+Find Kth Element - [Quick Select](https://www.youtube.com/watch?v=fnbImb8lo88&ab_channel=Pepcoding)
+
 ### Searching Algos
 1. Binary Search
 
+## Data Structure
+1. Arrays
+1. Linked List
+1. Stack
+1. Queue
+1. Tree
 
 ## Coding Practice
 https://450dsa.com/array
 
-# Java
-## Questions 
-
-***
-
-# System Design
-
-***
-
-# Leadership and Management
-
-
-``
-***
 Find answers to?
 1. what is stable sorting?
 2. How to solve the ordering/sequencing problem in the message queue? Also, consider distributed scenarios.
+
+### Next to Study
+* DFS & BFS
+* Topological Sort
+
+
+***
+
 
 # Complexity charts
 
