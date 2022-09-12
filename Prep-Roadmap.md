@@ -2,10 +2,10 @@
 Good Sources
 ***************************
 
-https://techdevguide.withgoogle.com/
-https://github.com/jwasham/coding-interview-university
-http://courses.csail.mit.edu/iap/interview/materials.php
-https://en.wikipedia.org/wiki/Category:Software_optimization
+* https://techdevguide.withgoogle.com/
+* https://github.com/jwasham/coding-interview-university
+* http://courses.csail.mit.edu/iap/interview/materials.php
+* https://en.wikipedia.org/wiki/Category:Software_optimization
 -------------------------------------
 Next to Study
 
