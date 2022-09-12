@@ -1,4 +1,4 @@
-# Important Study Links
+### Important Study Links
 
 http://www.javarticles.com/category/design-patterns 
 
@@ -78,9 +78,8 @@ index.html
 * Fork Join Pool - https://dzone.com/articles/a-look-at-forkjoinpool
 * https://docs.oracle.com/javase/tutorial/essential/concurrency/forkjoin.html
 
-### Java Basic
+### Java Immutability
 
-Immutability
 * https://howtodoinjava.com/core-java/basics/how-to-make-a-java-class￾immutable/
 * https://www.journaldev.com/129/how-to-create-immutable-class-in-java
 
@@ -90,10 +89,8 @@ Immutability
 * https://blog.takipi.com/forkjoin-framework-vs-parallel-streams-vs-executorservice￾the-ultimate-benchmark/
 * Computer Science School - https://en.wikiversity.org/wiki/School:Computer_Science/Degree
 * Computer Science Portal - https://en.wikipedia.org/wiki/Portal:Computer_science
-* Algorithm list, category wise - https://commons.wikimedia.org/wiki/Category:Algorithms
+* Algorithm list, category-wise - https://commons.wikimedia.org/wiki/Category:Algorithms
 
-### Algorithm Complexity Types - 
-* https://stackoverflow.com/questions/1857244/what-are-the-differences-between-np￾np-complete-and-np-hard
-* http://www.geeksforgeeks.org/np-completeness-set-1/
+### Other
 * Map Reduce - https://dzone.com/articles/word-count-hello-word-program-in￾mapreduce
 * Videos of All Topics - https://adunivids.neocities.org/
