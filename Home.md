@@ -24,6 +24,10 @@ Experience - 10
 
 Find Kth Element - [Quick Select](https://www.youtube.com/watch?v=fnbImb8lo88&ab_channel=Pepcoding)
 
+### Algorithm Complexity Types - 
+* https://stackoverflow.com/questions/1857244/what-are-the-differences-between-np￾np-complete-and-np-hard
+* http://www.geeksforgeeks.org/np-completeness-set-1/
+
 ### Searching Algos
 1. Binary Search
 
