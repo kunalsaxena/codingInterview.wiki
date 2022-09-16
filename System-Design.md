@@ -24,6 +24,56 @@ https://www.youtube.com/watch?v=r6TEO6_XsiM&ab_channel=PhilKoopman
 https://medium.com/swlh/whats-the-difference-between-solution-architecture-and-design-2a3c1507fcb8
 SDLC Full course - https://users.ece.cmu.edu/~koopman/lectures/index.html
 
+## S O L I D
+ 
+* S - https://www.geeksforgeeks.org/single-responsibility-principle-in-java-with-examples/
+* O - https://www.geeksforgeeks.org/open-closed-principle-in-java-with-examples/
+* L - https://javatechonline.com/solid-principles-the-liskov-substitution-principle/ AND https://reflectoring.io/lsp-explained/
+* I - https://javatechonline.com/solid-principles-the-interface-segregation-principle/
+* D - https://www.geeksforgeeks.org/dependecy-inversion-principle-solid/
+
+## Design Patterns
+### Creational Patterns
+Singleton Pattern
+- https://dzone.com/articles/singleton-design-pattern-%E2%80%93
+- https://dzone.com/articles/java-singletons-using-enum
+
+Factory Pattern
+- https://refactoring.guru/design-patterns/factory-method
+- https://www.geeksforgeeks.org/factory-method-design-pattern-in-java/
+
+Abstract Factory Pattern
+- https://www.youtube.com/watch?v=17i8a-pUtx8&ab_channel=KeertiPurswani
+- https://www.geeksforgeeks.org/abstract-factory-pattern/?ref=rp
+
+Builder Pattern
+- https://refactoring.guru/design-patterns/builder
+- https://howtodoinjava.com/design-patterns/creational/builder-pattern-in-java/
+
+Prototype Pattern (Object cloning)
+- https://refactoring.guru/design-patterns/prototype
+- https://www.geeksforgeeks.org/prototype-design-pattern/
+
+### Behavioural Patterns
+
+Command Pattern
+
+Adapter Pattern
+
+Facade Pattern
+
+http://howtodoinjava.com/design-patterns/creational/prototype-design-pattern-in-java/ 
+
+https://dzone.com/articles/design-patterns-uncovered 
+
+https://dzone.com/articles/design-patterns-strategy 
+
+https://stackoverflow.com/questions/370258/real-world-example-of-the-strategy-pattern 
+
+### Extra sources 
+http://www.javarticles.com/category/design-patterns 
+
+http://www.oodesign.com/ 
 
 ### System Design 
 
