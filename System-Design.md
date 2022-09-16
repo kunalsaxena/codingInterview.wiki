@@ -19,9 +19,10 @@ Architecture Design tutorial - https://www.youtube.com/watch?v=m2FlZNRELYA&ab_ch
 https://leetcode.com/discuss/career/229177/My-System-Design-Template
 
 **source - **
-https://course.ece.cmu.edu/~ece642/lectures/12_Architecture_HLD.pdf
-https://www.youtube.com/watch?v=r6TEO6_XsiM&ab_channel=PhilKoopman
-https://medium.com/swlh/whats-the-difference-between-solution-architecture-and-design-2a3c1507fcb8
+* https://course.ece.cmu.edu/~ece642/lectures/12_Architecture_HLD.pdf
+* https://www.youtube.com/watch?v=r6TEO6_XsiM&ab_channel=PhilKoopman
+* https://medium.com/swlh/whats-the-difference-between-solution-architecture-and-design-2a3c1507fcb8
+
 SDLC Full course - https://users.ece.cmu.edu/~koopman/lectures/index.html
 
 ## S O L I D
@@ -61,6 +62,26 @@ Command Pattern
 Adapter Pattern
 
 Facade Pattern
+
+Strategy Pattern
+
+Observer Pattern
+
+Decorator Pattern
+
+Proxy Pattern
+
+Bridge Pattern
+
+Template method Pattern
+
+Composite Pattern
+
+Iterator Pattern
+
+State Pattern
+
+Null Object Pattern
 
 http://howtodoinjava.com/design-patterns/creational/prototype-design-pattern-in-java/ 
 
