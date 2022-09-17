@@ -55,27 +55,34 @@ Prototype Pattern (Object cloning)
 - https://refactoring.guru/design-patterns/prototype
 - https://www.geeksforgeeks.org/prototype-design-pattern/
 
-### Behavioural Patterns
-
-Command Pattern
+### Structural Patterns
 
 Adapter Pattern
 
 Facade Pattern
 
-Strategy Pattern
-
-Observer Pattern
-
-Decorator Pattern
-
 Proxy Pattern
 
 Bridge Pattern
 
-Template method Pattern
+Decorator Pattern
+- https://refactoring.guru/design-patterns/decorator
+- https://www.youtube.com/watch?v=v6tpISNjHf8&ab_channel=Geekific
 
 Composite Pattern
+
+### Behavioural Patterns
+
+Command Pattern
+
+Strategy Pattern
+- https://refactoring.guru/design-patterns/strategy
+
+Observer Pattern
+- https://refactoring.guru/design-patterns/observer
+- https://www.geeksforgeeks.org/observer-pattern-set-2-implementation/
+
+Template method Pattern
 
 Iterator Pattern
 
