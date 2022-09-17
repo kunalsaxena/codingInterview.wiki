@@ -82,13 +82,14 @@ Observer Pattern
 - https://refactoring.guru/design-patterns/observer
 - https://www.geeksforgeeks.org/observer-pattern-set-2-implementation/
 
+State Pattern
+- https://refactoring.guru/design-patterns/state
+
+Null Object Pattern
+
 Template method Pattern
 
 Iterator Pattern
-
-State Pattern
-
-Null Object Pattern
 
 http://howtodoinjava.com/design-patterns/creational/prototype-design-pattern-in-java/ 
 
