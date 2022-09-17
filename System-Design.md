@@ -54,6 +54,7 @@ Builder Pattern
 Prototype Pattern (Object cloning)
 - https://refactoring.guru/design-patterns/prototype
 - https://www.geeksforgeeks.org/prototype-design-pattern/
+- http://howtodoinjava.com/design-patterns/creational/prototype-design-pattern-in-java/ 
 
 ### Structural Patterns
 
@@ -77,6 +78,8 @@ Command Pattern
 
 Strategy Pattern
 - https://refactoring.guru/design-patterns/strategy
+- https://dzone.com/articles/design-patterns-strategy 
+- https://stackoverflow.com/questions/370258/real-world-example-of-the-strategy-pattern 
 
 Observer Pattern
 - https://refactoring.guru/design-patterns/observer
@@ -91,18 +94,11 @@ Template method Pattern
 
 Iterator Pattern
 
-http://howtodoinjava.com/design-patterns/creational/prototype-design-pattern-in-java/ 
 
-https://dzone.com/articles/design-patterns-uncovered 
-
-https://dzone.com/articles/design-patterns-strategy 
-
-https://stackoverflow.com/questions/370258/real-world-example-of-the-strategy-pattern 
-
-### Extra sources 
-http://www.javarticles.com/category/design-patterns 
-
-http://www.oodesign.com/ 
+### Extra sources
+- https://dzone.com/articles/design-patterns-uncovered  
+- http://www.javarticles.com/category/design-patterns 
+- http://www.oodesign.com/ 
 
 ### System Design 
 
