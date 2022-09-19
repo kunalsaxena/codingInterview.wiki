@@ -1,5 +1,7 @@
 # Java Interview Questions
 
+Association vs Abstraction vs Composition - https://stackoverflow.com/questions/885937/what-is-the-difference-between-association-aggregation-and-composition
+
 hashcode and equals override cases
 
 when to use serialization vs externalizable interface
