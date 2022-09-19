@@ -112,3 +112,6 @@ Iterator Pattern
 * http://horicky.blogspot.in/2010/10/scalable-system-design-patterns.html
 * http://www.aosabook.org/en/distsys.html
 * https://lethain.com/introduction-to-architecting-systems-for-scale/
+
+### To Study
+- GRASP - https://gist.github.com/dimabory/56e36474a1bb5573c08f26805a978fb5
