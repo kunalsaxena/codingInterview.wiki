@@ -108,6 +108,13 @@ Iterator Pattern
 * https://www.hiredintech.com/courses/algorithm-design
 * basics https://www.hiredintech.com/classrooms/system-design/lesson/52
 
+## LLD Questions
+- https://github.com/kumaransg/LLD
+- https://github.com/prasadgujar/low-level-design-primer
+
+### System Design questions
+- https://igotanoffer.com/blogs/tech/system-design-interviews
+
 ### Scalability Concepts
 * http://horicky.blogspot.in/2010/10/scalable-system-design-patterns.html
 * http://www.aosabook.org/en/distsys.html
@@ -117,3 +124,4 @@ Iterator Pattern
 - GRASP - https://gist.github.com/dimabory/56e36474a1bb5573c08f26805a978fb5
 
 http://horicky.blogspot.com/2010/10/scalable-system-design-patterns.html
+
