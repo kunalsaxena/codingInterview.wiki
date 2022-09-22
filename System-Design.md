@@ -123,5 +123,11 @@ Iterator Pattern
 ### To Study
 - GRASP - https://gist.github.com/dimabory/56e36474a1bb5573c08f26805a978fb5
 
+## Other Topics 
+- BareMetal host vs VM vs container - https://www.youtube.com/watch?v=Jz8Gs4UHTO8&ab_channel=ByteByteGo
+- Kubernetes vs Docker - https://www.youtube.com/watch?v=2vMEQ5zs1ko&ab_channel=IBMTechnology
+
+
+
 http://horicky.blogspot.com/2010/10/scalable-system-design-patterns.html
 
