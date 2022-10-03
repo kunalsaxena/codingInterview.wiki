@@ -10,13 +10,17 @@ Experience - 10
 2. Cracking the coding interview
 
 # Algorithms
-### Sorting Algos1. 
+### Sorting Algos. 
 1. Insertion Sort
 1. Merge Sort - [source - book]
 1. Quick Sort - [source - [https://youtu.be/COk73cpQbFQ](https://youtu.be/COk73cpQbFQ)]
 1. Heap Sort - https://www.geeksforgeeks.org/heap-sort
 1. Bubble Sort - [sourabhschool YT](https://www.youtube.com/watch?v=Jdtq5uKz)
 1. Selection Sort - [sourabhschool YT](https://www.youtube.com/watch?v=GUDLRan2DWM)
+
+### String Matching
+1. Naive String matching - https://www.geeksforgeeks.org/naive-algorithm-for-pattern-searching/
+1. Rabin Karp - https://www.geeksforgeeks.org/rabin-karp-algorithm-for-pattern-searching/
 
 **Extras**
 
