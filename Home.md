@@ -39,7 +39,14 @@ Find Kth Element - [Quick Select](https://www.youtube.com/watch?v=fnbImb8lo88&ab
 1. Tree
 
 ## Coding Practice
-https://450dsa.com/array
+- grind 75 - https://www.techinterviewhandbook.org/grind75?grouping=weeks
+- leet company wise 2022 - https://github.com/hxu296/leetcode-company-wise-problems-2022
+- leet premium problems - https://ttzztt.gitbooks.io/lc/content/array/k-empty-slots.html
+- leet company wise - https://github.com/krishnadey30/LeetCode-Questions-CompanyWise
+- (alternate) - https://github.com/MysteryVaibhav/leetcode_company_wise_questions
+- sean prashad - https://seanprashad.com/leetcode-patterns/
+- love babbar dsa sheet - https://450dsa.com/array
+- solutions and help - https://www.youtube.com/channel/UCMrgnopgrjjIJn-xyYhZ7nA/playlists
 
 Find answers to?
 1. what is stable sorting?
