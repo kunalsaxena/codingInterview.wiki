@@ -42,14 +42,13 @@ SDLC Full course - https://users.ece.cmu.edu/~koopman/lectures/index.html
 
 ### System Design 
 * Reading - * https://github.com/donnemartin/system-design-primer
+* Questions - https://igotanoffer.com/blogs/tech/system-design-interviews
 * Seat Booking System - https://softwareengineering.stackexchange.com/questions/117643/how-does-a-movie-theater-seat-booking-system-prevent-multiple-users￾from-reservi
 * Example Systems - https://www.educative.io/collection/5668639101419520/5649050225344512
 * More Examples - https://hackernoon.com/top-10-system-design-interview-questions￾for-software-engineers-8561290f0444
 * https://www.hiredintech.com/courses/algorithm-design
 * basics https://www.hiredintech.com/classrooms/system-design/lesson/52
 
-### System Design questions
-- https://igotanoffer.com/blogs/tech/system-design-interviews
 
 ### Scalability Concepts
 * http://horicky.blogspot.in/2010/10/scalable-system-design-patterns.html
