@@ -22,6 +22,10 @@ Experience - 10
 1. Naive String matching - https://www.geeksforgeeks.org/naive-algorithm-for-pattern-searching/
 1. Rabin Karp - https://www.geeksforgeeks.org/rabin-karp-algorithm-for-pattern-searching/
 
+Rabin Karp Program - https://algs4.cs.princeton.edu/53substring/RabinKarp.java.html
+
+Rolling hash concept - https://stackoverflow.com/questions/6109624/need-help-in-understanding-rolling-hash-computation-in-constant-time-for-rabin-k
+
 **Extras**
 
 [Radix Sort - why it is not used often](https://softwareengineering.stackexchange.com/questions/77529/why-isnt-radix-sort-used-more-often)
