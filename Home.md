@@ -60,6 +60,11 @@ Find answers to?
 1. what is stable sorting?
 2. How to solve the ordering/sequencing problem in the message queue? Also, consider distributed scenarios.
 
+
+DSA Patterns - https://github.com/kunalsaxena/codingInterview/wiki/DSA-Problem-Patterns
+
+---
+
 ### Next to Study
 * DFS & BFS
 * Topological Sort
