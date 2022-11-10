@@ -1,6 +1,7 @@
 ## S O L I D
  
 * S - https://www.geeksforgeeks.org/single-responsibility-principle-in-java-with-examples/
+ || https://stackify.com/solid-design-open-closed-principle/
 * O - https://www.geeksforgeeks.org/open-closed-principle-in-java-with-examples/
 * L - https://javatechonline.com/solid-principles-the-liskov-substitution-principle/ AND https://reflectoring.io/lsp-explained/
 * I - https://javatechonline.com/solid-principles-the-interface-segregation-principle/
