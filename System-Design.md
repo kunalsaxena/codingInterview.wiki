@@ -66,5 +66,7 @@ SDLC Full course - https://users.ece.cmu.edu/~koopman/lectures/index.html
 - More design questions - - https://github.com/checkcheckzz/system-design-interview
 ## Diagraming
 
-Tool - [App Diagrams](https://app.diagrams.net/?src=about)
+App Diagrams - https://app.diagrams.net/?src=about
+
+Excalidraw - https://excalidraw.com/ 
 
